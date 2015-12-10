@@ -12,3 +12,8 @@ Calculator class. It stores a string as a member variable.
 class Number is a subclass of Symbol and represents numbers. It stores a decimal value.
 class Operator is a subclass of Symbol and represents an operator. It stores the type of operation 
 that performs.
+
+More info about algorithms used:
+https://en.wikipedia.org/wiki/Reverse_Polish_notation
+https://en.wikipedia.org/wiki/Operator-precedence_parser
+https://en.wikipedia.org/wiki/Shunting-yard_algorithm
